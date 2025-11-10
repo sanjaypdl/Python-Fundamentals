@@ -1,0 +1,42 @@
+[
+  {
+    "name": "Raj",
+    "age": 30,
+    "position": "Manager",
+    "salary": 80000.0,
+    "department": "HR",
+    "location": "Perth"
+  },
+  {
+    "name": "Hari",
+    "age": 28,
+    "position": "Engineer",
+    "salary": 75000.0,
+    "department": "IT",
+    "location": "Sydney"
+  },
+  {
+    "name": "Sagar",
+    "age": 35,
+    "position": "Analyst",
+    "salary": 70000.0,
+    "department": "Finance",
+    "location": "Melbourne"
+  },
+  {
+    "name": "Manish",
+    "age": 25,
+    "position": "Technician",
+    "salary": 60000.0,
+    "department": "Support",
+    "location": "Adelaide"
+  },
+  {
+    "name": "Sanjay",
+    "age": 24,
+    "position": "CEO",
+    "salary": 80000.0,
+    "department": "Finance",
+    "location": "Perth"
+  }
+]
